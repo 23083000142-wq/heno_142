@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "moto1",
+      "description": "A sleek black sport motorcycle.",
+      "imageUrl": "https://images.unsplash.com/photo-1758887698931-a04c0a7368a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3BvcnQlMjBtb3RvcmN5Y2xlfGVufDB8fHx8MTc2NjQzMTQ3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sport motorcycle"
+    },
+    {
+      "id": "moto2",
+      "description": "A red cruiser motorcycle.",
+      "imageUrl": "https://images.unsplash.com/photo-1648300114851-22beb79471e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjcnVpc2VyJTIwbW90b3JjeWNsZXxlbnwwfHx8fDE3NjY0MzAzMTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cruiser motorcycle"
+    },
+    {
+      "id": "moto3",
+      "description": "A blue and white scooter.",
+      "imageUrl": "https://images.unsplash.com/photo-1503434396599-58ba8a18d932?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzY29vdGVyfGVufDB8fHx8MTc2NjUwMTYyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scooter"
+    },
+    {
+      "id": "moto4",
+      "description": "An orange adventure motorcycle.",
+      "imageUrl": "https://images.unsplash.com/photo-1666907418714-1b5f85aaf146?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhZHZlbnR1cmUlMjBtb3RvcmN5Y2xlfGVufDB8fHx8MTc2NjQzMDMxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "adventure motorcycle"
+    },
+    {
+      "id": "moto5",
+      "description": "A classic vintage style motorcycle.",
+      "imageUrl": "https://images.unsplash.com/photo-1611182150972-4094e06cba79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2aW50YWdlJTIwbW90b3JjeWNsZXxlbnwwfHx8fDE3NjY0MDA5NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage motorcycle"
+    },
+    {
+      "id": "moto6",
+      "description": "A modern electric motorcycle.",
+      "imageUrl": "https://images.unsplash.com/photo-1607091083645-31f4e28dc9af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxlbGVjdHJpYyUyMG1vdG9yY3ljbGV8ZW58MHx8fHwxNzY2NTAxNjI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electric motorcycle"
+    },
+    {
+      "id": "user1",
+      "description": "Profile picture of a user.",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjYzOTEyMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }
